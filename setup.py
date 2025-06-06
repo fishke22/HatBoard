@@ -44,7 +44,7 @@ setup(name='hatboard',
       install_requires=[
           'requests',
           'geopy',
-          'Django==2.2',
+          'Django==4.2.22',
           'djangorestframework==3.9.2',
           'django-cors-headers',
           'pytz==2018.9',
